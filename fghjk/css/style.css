@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+.headers{
+    display: grid;
+    grid-template-rows:285 60% 15% ;
+}
+.header1{
+    width: 100%;
+    height: 30px;
+    border: 1px solid black;
+    background-color: rgb(226, 226, 243);
+    text-transform: capitalize;
+    top:0;
+    display: grid;
+    grid-template-columns:60% 20% 20%;
+    font-size: 15;
+    
+    
+}
+.header1 li {
+    list-style: none;
+    display:inline-block;
+    margin: 10px 10px;
+}
+.header1-links1{
+padding-left: 100px;
+}
+
+.header1-icons{
+
+padding-top: 10px;
+margin-right: 20px;
+}
+.header1-icons .ico1{
+    margin-right: 20px;
+    z-index: 2;
+    position: relative;
+    cursor: pointer;
+}
+
+.header1 a{
+    text-decoration: none;
+    position: relative;
+}
+
+.header1 a::after{
+    width:0%;
+    height: 0%;
+    content: "";
+    bottom:0;
+    left:-10px;
+    position: absolute;
+    transition:.4s;
+   
+}
+.header1 a:hover::after{
+    background-color:rgb(102, 0, 0);
+    position: absolute;
+    content:"";
+    left:-10px;
+    bottom:0;
+    width:2px;
+    height: 100%;
+    transition:.4s;
+    
+
+}
+
+.header1 a::before{
+    width:0%;
+    height: 0%;
+    content: "";
+    right:-10px;
+   top:0;
+    position: absolute;
+    transition:.4s;
+   
+}
+.header1 a:hover::before{
+    background-color:rgb(102, 0, 0);
+    position: absolute;
+    content:"";
+    right:-10px;
+    top:0;
+    width:1px;
+    height: 100%;
+    transition:.4s;
+}
+.header1 a:hover{
+    color: #faa30e;
+}
+
+
+
+
+
+
+
+
+
+
+.header1-icons .ico-wrap {
+    display: inline-block;
+    margin-right: 20px;
+    position: relative;
+    z-index: 1;
+    cursor: pointer;
+     transition:all .4s;
+}
+.header1-icons .ico-wrap:hover i {
+        color: #faa30e;
+       transform: rotateY(180deg); 
+}
+
+
+.header1-icons .ico-wrap::after,
+.header1-icons .ico-wrap::before {
+    content: "";
+    position: absolute;
+    width: 1px;
+    height: 0%;
+    background: rgb(102,0,0);
+    transition: .4s;
+}
+
+.header1-icons .ico-wrap::after {
+    left: -10px;
+    bottom: 0;
+}
+
+.header1-icons .ico-wrap::before {
+    right: -10px;
+    top: 0;
+}
+
+.header1-icons .ico-wrap:hover::after,
+.header1-icons .ico-wrap:hover::before {
+    height: 100%;
+}
+
+/* ////////////////////////////////////////////////////////////////////////////////////////////////////////// */
+
+.header2{
+    width: 100%;
+    height: 90px;
+background-color: rgb(226, 226, 243);
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+font-size: larger;
+text-align: center;
+}
+
+.header2 img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    
+
+    
+}
+.header2-links{
+    
+    padding-left: 10px;
+    flex-grow: 2;
+    /* background-color: rgb(152, 129, 129); */
+    
+}
+.header2-logo{
+    flex-grow: 1;
+    /* background-color: rgb(209, 38, 38); */
+    height: auto;
+}
+.header2-icons{
+    flex-grow: 1;
+    /* background-color: rgb(120, 120, 201); */
+}
+
+
+.header2 li {
+    list-style: none;
+    display:inline-block;
+    margin: 10px 10px;
+}
+.header2-links2{
+padding-left: 100px;
+}
+
+.header2-icons .ico-wrap{
+    z-index: 2;
+    position: relative;
+    cursor: pointer;
+    margin-right: 15px;
+}
+.header2-icons .ico-wrap:hover{
+   color:#faa30e;
+}
+
+.header2 a,.header2 span{
+    text-decoration: none;
+    position: relative;
+}
+.header2 a{
+animation-name: change;
+animation-duration: 3s;
+
+}
+
+@keyframes change {
+    from{
+      bottom:0;
+      left:0;
+      width: 1px;
+      height:0%;
+      background-color: #faa30e;
+    }
+    to{
+        bottom:0;
+      left:0;
+      width: 1px;
+      height:100%;
+      background-color: #faa30e;
+      an
+    }
+   
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+.header2 a::after{
+    width:0%;
+    height: 2px;
+    content: "";
+    bottom:0px;
+    left:-5px;
+    position: absolute;
+    transition:.4s;
+   
+}
+.header2 a:hover::after{
+    background-color:rgb(102, 0, 0);
+    position: absolute;
+    content:"";
+    left:-5px;
+    bottom:0px;
+    width:2px;
+    height: 100%;
+    transition:.4s;
+    
+
+}
+
+.header2 a::before{
+    width:0;
+    height: 2px;
+    content: "";
+    right:-5px;
+    bottom:0;
+    position: absolute;
+    transition:.4s;
+   
+}
+.header2 a:hover::before{
+    background-color:rgb(102, 0, 0);
+    position: absolute;
+    content:"";
+    right:-5px;
+    bottom:0px;
+    width:1px;
+    height: 100%;
+    transition:.4s;
+}
+.header2 a:hover{
+    color: #ff950b;
+}
+
+
+/*  ///////////////////////////////////////////////////////////////////////////////////////////////////// */
+/* .header2 a::after{
+content: "";
+position: absolute;
+top:-5px;
+left:0;
+width: 0%;
+height: 1px;
+background-color: #ff950b;
+transition: .4s;
+}
+.header2 a:hover::after{
+content: "";
+position: absolute;
+top:-5px;
+left:0;
+width: 100%;
+height: 1px;
+background-color: #ff950b;
+transition: .4s;
+transition-delay: .4s;
+}
+
+.header2 a::before{
+content: "";
+position: absolute;
+bottom:-5px;
+left:0;
+width: 0%;
+height: 1px;
+background-color: #ff950b;
+transition: .4s;
+}
+.header2 a:hover::before{
+content: "";
+position: absolute;
+bottom:-5px;
+left:0;
+width: 100%;
+height: 1px;
+background-color: #ff950b;
+transition: .4s;
+transition-delay: .4s;
+} */ */
